@@ -1,8 +1,8 @@
 # CS4501 – Compiler Design Lab
 
 **Student Details:**
-- **Name:** Jagarnath Mali
-- **Register Number:** 24CS0345
+- **Name:** Thinles Wangchok 
+- **Register Number:** 24CS0994
 - **Semester:** V/K
 - **Academic Year:** 2026–2027
 
